@@ -1,8 +1,8 @@
-Welcome to the SoundCloud-Clone wiki!
+Welcome to the SoundWave wiki!
 
-# SoundCloud-Clone Design Docs
+# SoundWave Design Docs
 
-[SoundCloud-Clone Live]()
+[SoundWave Live]()
 
 - [MVP List](https://github.com/apgupta3091/SoundCloud-Clone/wiki/MVP-List)
 - [Schema](https://github.com/apgupta3091/SoundCloud-Clone/wiki/Schema)
