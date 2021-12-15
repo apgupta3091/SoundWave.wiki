@@ -1,3 +1,3 @@
 # MVP List
 
-SoundWave is a clone of the popular music streaming app SoundCloud which allows users to stream, listen, comment and upload music.
+SoundWave is a clone of SoundCloud, A music streaming app which allows users to stream their favorite songs as well as upload their own music to the platform.
