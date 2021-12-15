@@ -15,3 +15,11 @@ SoundWave is a clone of SoundCloud, A music streaming app which allows users to 
 ### 6. User pages (2 days)
 
 ### 7. Production README (0.5 days)
+
+# Bonus
+
+### Likes
+
+### Playlists
+
+### Follow Accounts
