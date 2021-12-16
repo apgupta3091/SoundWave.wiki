@@ -33,3 +33,18 @@
 - `has_many comments`
 
 ## `Comments`
+|**column name**|**data types**|**details**|
+|---|---|---|
+|`id`|integer   |not null, primary key   |
+|`content`|string   |not null  |
+|`user_id`|integer   |not null,  indexed, foreign_key   |
+|`song_id`|integer    |not null, indexed, foreign_key  |
+|`created_at`|datetime  |not null   |
+|`updated_at`|datetime   |not null   |
+
+- `user_id` references `users`
+- `song_id` references `songs`
+- index on `user_id`
+- index on `song_id`
+- `belongs_to user`
+- `belongs_to song`
