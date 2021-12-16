@@ -3,13 +3,14 @@
 ## `Users`
 |**column name**|**data types**|**details**|
 |---|---|---|
-|`id`  |   |   |
-|`username`   |   |   |
-|`email`   |   |   |
-|`password_digest   |   |   |
-|`session_token`   |   |   |
-|`created_at`   |   |   |
-|`updated_at`   |   |   |
+|`id`|integer   |   |
+|`username`|string   |   |
+|`email`|string    |   |
+|`password_digest`|string    |   |
+|`session_token`|string    |   |
+|`created_at`|datetime  |   |
+|`updated_at`|datetime   |   |
+
 ## `Songs`
 
 ## `Comments`
