@@ -1,3 +1,1 @@
-# Schema
-
 # Postgres Database Schema
