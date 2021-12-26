@@ -33,6 +33,6 @@ The following routes will be defined in the `App` Component, and will render the
 - `/users/:userId`
    - `NavBar`
    - `UserProfile`
-         - `UserSongList`
-            - `SongItem`
+      - `UserSongList`
+         - `SongItem`
    - `SongBar`
