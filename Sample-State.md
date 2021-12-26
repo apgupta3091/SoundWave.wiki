@@ -4,54 +4,58 @@
 {
     entities: {
         users: {
-            12: {
-                id: 12,
-                username: "givemefood"
+            1: {
+                id: 1,
+                username: "helloworld",
+                email: "helloworld@gmail.com"
+
             },
-            23: {
-                id: 23,
-                username: "ilovepotatoes",
-            },
-            99: {
-                id: 99,
-                username: "teddypup",
-            }
-        },
-        tracks: {
             2: {
                 id: 2,
-                title: "Shiki No Uta",
-                uploaderId: 12
+                username: "johncena",
+                email: "johncena@gmail.com"
             },
-            35: {
-                id: 35,
-                title: "Numb",
-                uploaderId: 37
+            3: {
+                id: 3,
+                username: "user3",
+                email: "user3@gmail.com
+            }
+        },
+        songs: {
+            1: {
+                id: 1,
+                title: "Hello World",
+                userId: 1
             },
-            76: {
-                id: 76,
-                title: "Rolling Star",
-                uploaderId: 91
+            2: {
+                id: 2,
+                title: "Duck Song",
+                userId: 2
+            },
+            3: {
+                id: 3,
+                title: "California",
+                userId: 3
             }
         },
         comments: {
-            5: {
-                id: 5,
-                body: "lOvE tHiS sOnG!!"
-                commenterId: 23,
-                trackId: 57
+            1: {
+                id: 1,
+                content: "Best Song!"
+                commenterId: 1,
+                trackId: 1
             },
-            55: {
-                id: 55,
-                body: "Best song from Bleach, hands down."
-                commenterId: 6,
-                trackId: 76
-            },
-            89: {
-                id: 89,
-                body: "tbt!!!",
-                commenterId: 88,
+            2: {
+                id: 2,
+                content: "This beat goes hard!"
+                commenterId: 2,
                 trackId: 2
+            },
+            3: {
+                id: 3,
+                content: "Love this song!",
+                commenterId: 3,
+                trackId: 3
             }
         }
     },
@@ -60,11 +64,11 @@
         continuousPlayer: true
     }
     session: {
-        currentUserId: 12
+        currentUserId: 1
     },
     errors: {
-        login: ["Check your login credentials and try again."],
-        trackForm: ["Title cannot be blank."],
+        login: ["Incorrect login credentials, try again."],
+        songForm: ["Title cannot be blank."],
         comment: ["Comment cannot be empty."]
     }
 }
