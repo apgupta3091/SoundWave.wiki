@@ -6,4 +6,4 @@
   - App
     - `NavBar`
        - `NavLinks`
-    - [Main Component]
+    - [ Main Component ]
