@@ -7,55 +7,61 @@
             1: {
                 id: 1,
                 username: "helloworld",
-                email: "helloworld@gmail.com"
+                email: "helloworld@gmail.com",
+                profilePic: 'somepath/hello.png'
 
             },
             2: {
                 id: 2,
                 username: "johncena",
-                email: "johncena@gmail.com"
+                email: "johncena@gmail.com",
+                profilePic: 'somepath/jon.png'
             },
             3: {
                 id: 3,
                 username: "user3",
-                email: "user3@gmail.com
+                email: "user3@gmail.com,
+                profilePic: 'somepath/hello.png'
             }
         },
         songs: {
             1: {
                 id: 1,
                 title: "Hello World",
-                userId: 1
+                userId: 1,
+                songPic: 'somepath/world.png'
             },
             2: {
                 id: 2,
                 title: "Duck Song",
-                userId: 2
+                userId: 2,
+                songPic: 'somepath/duck.png'
             },
             3: {
                 id: 3,
                 title: "California",
-                userId: 3
+                userId: 3,
+                songPic: 'somepath/cali.png'
             }
         },
         comments: {
             1: {
                 id: 1,
                 content: "Best Song!"
-                commenterId: 1,
-                trackId: 1
+                userId: 1,
+                songId: 1
             },
             2: {
                 id: 2,
                 content: "This beat goes hard!"
-                commenterId: 2,
-                trackId: 2
+                userId: 2,
+                songId: 2
             },
             3: {
                 id: 3,
                 content: "Love this song!",
-                commenterId: 3,
-                trackId: 3
+                userId: 3,
+                songId: 3
             }
         }
     },
