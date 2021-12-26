@@ -3,4 +3,4 @@
 ## Organization for Frontend Components
 
 - Root
--- app
+* *  App
