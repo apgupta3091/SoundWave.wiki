@@ -22,3 +22,12 @@ The following routes will be defined in the `App` Component, and will render the
 - `/login`
    - `SessionForm`
 
+## If logged in:
+
+- `/`
+   - `Splash`
+      - `Log In`
+      - `Sign Up`
+
+- `/login`
+   - `SessionForm`
