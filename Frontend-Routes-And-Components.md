@@ -5,3 +5,5 @@
 - Root
   - App
     - `NavBar`
+       - `NavLinks`
+    - [Main Component]
