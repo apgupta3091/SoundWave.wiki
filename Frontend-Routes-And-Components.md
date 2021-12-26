@@ -36,3 +36,14 @@ The following routes will be defined in the `App` Component, and will render the
       - `UserSongList`
          - `SongItem`
    - `SongBar`
+
+- `/upload`
+   - `SongCreateForm`
+   - `SongBar`
+     
+- `/tracks/:trackId`
+   - `SongShowItem`
+      - `CommentForm`
+      - `CommentIndex`
+         - `CommentItem`
+   - `SongBar`
