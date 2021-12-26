@@ -24,10 +24,15 @@ The following routes will be defined in the `App` Component, and will render the
 
 ## If logged in:
 
-- `/`
-   - `Splash`
-      - `Log In`
-      - `Sign Up`
+- `/discover`
+   - `NavBar`
+      - `SongIndex`
+         - `SongItem`
+      - `SongBar`
 
-- `/login`
-   - `SessionForm`
+- `/users/:userId`
+   - `NavBar`
+   - `UserProfile`
+         - `UserSongList`
+            - `SongItem`
+   - `SongBar`
