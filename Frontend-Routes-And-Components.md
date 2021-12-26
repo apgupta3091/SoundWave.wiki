@@ -1,6 +1,6 @@
 # Frontend Routes and Components
 
-## Organization for Frontend Components
+## Organization for Frontend Components:
 
 - Root
   - App
@@ -12,5 +12,4 @@
 
 The following routes will be defined in the `App` Component, and will render the components as the `[Main Component]` above.
 
------------------------------------------------------------
-
+## If not logged in:
