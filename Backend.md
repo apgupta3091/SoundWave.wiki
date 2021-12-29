@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### `Users`
-- `GET /api/users` - Returns the user information for the User search feature
+- `GET /api/users/:id` - Returns the user information for the User search feature
 - `POST /api/users` - Signs up a user
 
 ### `Session`
