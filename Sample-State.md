@@ -8,20 +8,17 @@
                 id: 1,
                 username: "helloworld",
                 email: "helloworld@gmail.com",
-                profilePic: 'somepath/hello.png'
 
             },
             2: {
                 id: 2,
                 username: "johncena",
                 email: "johncena@gmail.com",
-                profilePic: 'somepath/jon.png'
             },
             3: {
                 id: 3,
                 username: "user3",
                 email: "user3@gmail.com,
-                profilePic: 'somepath/hello.png'
             }
         },
         songs: {
@@ -29,19 +26,16 @@
                 id: 1,
                 title: "Hello World",
                 userId: 1,
-                songPic: 'somepath/world.png'
             },
             2: {
                 id: 2,
                 title: "Duck Song",
                 userId: 2,
-                songPic: 'somepath/duck.png'
             },
             3: {
                 id: 3,
                 title: "California",
                 userId: 3,
-                songPic: 'somepath/cali.png'
             }
         },
         comments: {
