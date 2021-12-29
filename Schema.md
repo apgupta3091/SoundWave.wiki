@@ -21,13 +21,13 @@
 |**column name**|**data types**|**details**|
 |---|---|---|
 |`id`|integer   |not null, primary key   |
-|`user_id`|integer   |not null,  indexed, foreign_key   |
+|`artist_id`|integer   |not null,  indexed, foreign_key   |
 |`title`|string    |not null, indexed   |
 |`created_at`|datetime  |not null   |
 |`updated_at`|datetime   |not null   |
 
-- `user_id` references `users`
-- index on `user_id`
+- `artist_id` references `users`
+- index on `artist_id`
 - index on `title`
 - `belongs_to user`
 - `has_many comments`
@@ -37,7 +37,7 @@
 |---|---|---|
 |`id`|integer   |not null, primary key   |
 |`content`|string   |not null  |
-|`user_id`|integer   |not null,  indexed, foreign_key   |
+|`artist_id`|integer   |not null,  indexed, foreign_key   |
 |`song_id`|integer    |not null, indexed, foreign_key  |
 |`created_at`|datetime  |not null   |
 |`updated_at`|datetime   |not null   |
