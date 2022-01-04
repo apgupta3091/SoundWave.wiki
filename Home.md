@@ -2,7 +2,7 @@ Welcome to the SoundWave wiki!
 
 # SoundWave Design Docs
 
-[SoundWave Live]()
+[SoundWave Live](https://soundwave-aa.herokuapp.com/#/)
 
 - [MVP List](https://github.com/apgupta3091/SoundCloud-Clone/wiki/MVP-List)
 - [Schema](https://github.com/apgupta3091/SoundCloud-Clone/wiki/Schema)
